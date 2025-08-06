@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function siri() {
+        alert("Good morning");
+    }
+    function alexa() {
+        alert("Play some music");
+    }
+    function pandu() {
+        alert("Good afternoon");
+    }
+    function mrec() {
+        alert("Welcome to  Malla Reddy Engineering college");
+    }
+    function section() {
+        alert("Right click detected");
+        return false;
+    }
+</script>
+<body>
+    <h3>Mouse Events</h3>
+    <button onclick="siri()">On click me</button>
+    <button ondoubleclick="alexa()">Double click me</button>
+    <button onmouseout="pandu()">Mouse out</button>
+    <button onmousedown="siri()">Mouse down</button>
+    <button onmousemove="mrec()">Mouse move</button>
+    <button oncontextmenu="return section()">Right click</button>
+</body>
+</html>

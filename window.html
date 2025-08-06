@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Events with Output</title>
+</head>
+<body>
+    <h2>Open the browser console to see window events in action</h2>
+    <pre>
+References:
+1. load event: https://developer.mozilla.org/en-US/docs/Web/API/Window/load_event
+2. resize event: https://developer.mozilla.org/en-US/docs/Web/API/Window/resize_event
+3. beforeunload event: https://developer.mozilla.org/en-US/docs/Web/API/Window/beforeunload_event
+4. console.log: https://developer.mozilla.org/en-US/docs/Web/API/Console/log
+    </pre>
+
+    <script>
+        window.addEventListener('load', function () {
+            console.log('window is loaded');
+        });
+
+        window.addEventListener('resize', function () {
+            console.log(`window resized to ${window.innerWidth}x${window.innerHeight}`);
+        });
+
+        window.addEventListener('beforeunload', function (event) {
+            event.preventDefault();
+            event.returnValue = '';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+            background-color: yellow;
+            color: red;
+           
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <h2>Heading</h2>
+        <p>paragraph1</p>
+        <p id="target">paragraph2</p>
+        <p>paragraph3</p>
+    </div>
+    <script>
+        const elem = document.getElementById("target");
+        console.log("ParentElement:", elem.parentElement.id);
+        const children = elem.parentElement.children;
+        console.log("children", children);
+        console.log("firstchild:", elem.parentElement.firstElementChild.innerText);
+        console.log("lastchild:", elem.parentElement.lastElementChild.innerText);
+        console.log("previous sibling:", elem.previousElementSibling.innerText);
+        console.log("next sibling:", elem.nextElementSibling.innerText);
+        console.log("previousSibling:", elem.previousSibling);
+        console.log("childNodes:", elem.childNodes);
+    </script>
+</body>
+</html>

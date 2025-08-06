@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<sc>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const car = {
+            brand : "Mahindra",
+            model : "Thar",
+            year  : 2025,
+            color : "Blue"
+            start :function() {
+                return this.brand + " "+this.model + "is starting!"; 
+            }
+        };
+
+        document.writeln("Car Brand:"+ car.brand+"<br>");
+        document.writeln("Carmodel"+ car["model"]+"<br>");
+        document.writeln("Year"+car.year+"<br");
+        document.writeln(car.start());
+    </script>
+    "car brand:Mahindra";
+    <br>
+    "car model:Thar";
+    <br>
+    "Year:2025";
+    <br>
+    "Mahindra Thar is starting";
+</body>
+</html>

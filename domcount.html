@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="count">0</p>
+    <button onclick="increase()">+1</button>
+    <button onclick="decrease()">-1</button>
+    <button onclick="reset()">0</button>
+    <script>
+        let num=10;
+        function increase(){
+            num++;
+            document.getElementById("count").innerText = num;
+            document.body.style.backgroundColor="Red";
+            
+
+        }
+   
+        function decrease(){
+            num--;
+            document.getElementById("count").innerText = num;
+            document.body.style.backgroundColor="green";000000
+        }
+       
+        function reset(){
+             num = 0;
+            document.getElementById("count").innerText = num;
+            document.body.style.backgroundColor="blue";
+        }
+    </script>
+</body>
+</html>
